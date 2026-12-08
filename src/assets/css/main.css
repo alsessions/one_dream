@@ -5,7 +5,7 @@
 
 /* Theme configuration */
 @theme {
-  /* Primary: Electric Lime - WCAG AA compliant palette */
+  /* Primary colors */
   --color-primary-50: oklch(0.986 0.031 120.757);
   --color-primary-100: oklch(0.967 0.067 122.328);
   --color-primary-200: oklch(0.938 0.127 124.321);

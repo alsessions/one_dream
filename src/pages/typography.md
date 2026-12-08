@@ -3,7 +3,7 @@ title: Typography Test
 description: A comprehensive test page showcasing all typography styles and prose elements.
 ---
 
-This page demonstrates all the typography styles available in the Electric Lime starter. It serves as both a test page and a reference for content creators.
+This page demonstrates the site's typography styles for testing and content editing.
 
 ## Headings
 

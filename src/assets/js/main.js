@@ -1,5 +1,5 @@
 /**
- * Electric Lime - Main JavaScript
+ * One Dream site JavaScript
  * Alpine.js setup
  */
 
@@ -68,18 +68,6 @@ document.addEventListener(
 
     // Initialize range inputs
     initRangeInputs();
-
-    // Electric Lime console branding
-    console.log(
-      "%c Electric Lime %c 11ty Starter ",
-      "background: linear-gradient(135deg, #65a30d 0%, #4d7c0f 100%); color: white; font-size: 16px; font-weight: bold; padding: 8px 12px; border-radius: 8px 0 0 8px;",
-      "background: #18181b; color: #65a30d; font-size: 16px; font-weight: bold; padding: 8px 12px; border-radius: 0 8px 8px 0;"
-    );
-    console.log(
-      "%c Made with love by FreshJuice Team %c https://freshjuice.dev",
-      "color: #71717a; font-size: 12px;",
-      "color: #65a30d; font-size: 12px;"
-    );
   },
   { once: true }
 );

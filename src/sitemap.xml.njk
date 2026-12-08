@@ -1,6 +1,10 @@
----
-permalink: /sitemap.xml
-eleventyExcludeFromCollections: true
+---js
+{
+  eleventyComputed: {
+    permalink: ({ build }) => build.url ? "/sitemap.xml" : false
+  },
+  eleventyExcludeFromCollections: true
+}
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>

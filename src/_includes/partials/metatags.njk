@@ -12,7 +12,9 @@
 <meta name="generator" content="{{ eleventy.generator }}">
 
 {# Canonical URL #}
+{% if build.url %}
 <link rel="canonical" href="{{ pageUrl }}">
+{% endif %}
 
 {# Robots #}
 {% if noindex %}
@@ -33,9 +35,11 @@
 <meta property="og:type" content="{% if layout == 'layouts/post.njk' %}article{% else %}website{% endif %}">
 <meta property="og:title" content="{{ pageTitle }}">
 <meta property="og:description" content="{{ pageDescription | striptags | truncate(160) }}">
+{% if build.url %}
 <meta property="og:url" content="{{ pageUrl }}">
+{% endif %}
 <meta property="og:site_name" content="{{ metadata.title }}">
-{% if pageImage %}
+{% if build.url and pageImage %}
   <meta property="og:image" content="{{ build.url }}{{ pageImage }}">
 {% endif %}
 <meta property="og:locale" content="{{ metadata.language | default('en_US') }}">
@@ -44,7 +48,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ pageTitle }}">
 <meta name="twitter:description" content="{{ pageDescription | striptags | truncate(160) }}">
-{% if pageImage %}
+{% if build.url and pageImage %}
   <meta name="twitter:image" content="{{ build.url }}{{ pageImage }}">
 {% endif %}
 {% if metadata.twitter %}
@@ -66,11 +70,11 @@
   {% endif %}
 {% endif %}
 
-{# Favicon by https://realfavicongenerator.net #}
+{# Site icons #}
 <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
 <link rel="shortcut icon" href="/favicon.ico" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="Electric Lime by FreshJuice" />
+<meta name="apple-mobile-web-app-title" content="{{ metadata.title }}" />
 <link rel="manifest" href="/site.webmanifest" />
 
 {# Theme color #}

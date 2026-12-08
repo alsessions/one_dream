@@ -41,7 +41,7 @@ export default function () {
     environment: process.env.ELEVENTY_ENV || "development",
     isProduction,
     url: isProduction
-      ? "https://electric-lime-starter.freshjuice.dev"
+      ? (process.env.SITE_URL || "https://onedreamkitchen.com").replace(/\/+$/, "")
       : "http://localhost:8080",
     hash: {
       short: hash.slice(0, 7),
@@ -54,8 +54,8 @@ export default function () {
       formatted: formatDate(date),
     },
     issues: {
-      owner: "freshjuice-dev",
-      repo: "electric-lime-11ty-starter",
+      owner: "alsessions",
+      repo: "one_dream",
     },
   };
 }

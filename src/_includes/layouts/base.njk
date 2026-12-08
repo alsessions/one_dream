@@ -24,7 +24,9 @@
   {% endif %}
 
   {# RSS Feed #}
+  {% if build.url %}
   <link rel="alternate" type="application/rss+xml" title="{{ metadata.title }}" href="/feed.xml">
+  {% endif %}
 
   {# Cookie Consent #}
   {% include "partials/cookies.njk" %}
