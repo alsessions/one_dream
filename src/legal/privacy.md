@@ -113,7 +113,7 @@ We keep your data for as long as necessary, which means:
 
 Questions about privacy? Concerns? Just want to chat?
 
-- **Email:** onedream@gmail.com
+- **Email:** {{ metadata.email }}
 - **Carrier Pigeon:** Not supported (yet)
 - **Telepathy:** Still in beta
 

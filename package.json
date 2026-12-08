@@ -1,38 +1,23 @@
 {
-  "name": "electric-lime-11ty-starter",
+  "name": "one_dream",
   "version": "1.0.0",
-  "description": "A vibrant lime-green themed 11ty starter with Nunjucks, Tailwind CSS, and Alpine.js",
+  "description": "Website for One Dream in Stittville, NY",
   "license": "MIT",
-  "author": {
-    "name": "FreshJuice",
-    "email": "contact@freshjuice.dev",
-    "url": "https://freshjuice.dev/"
-  },
-  "contributors": [
-    {
-      "name": "Alex Zappa",
-      "email": "alex@zappa.dev",
-      "url": "https://alex.zappa.dev/"
-    }
-  ],
+  "author": "Al Sessions",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/freshjuice-dev/electric-lime-11ty-starter.git"
+    "url": "git+https://github.com/alsessions/one_dream.git"
   },
-  "homepage": "https://github.com/freshjuice-dev/electric-lime-11ty-starter#readme",
+  "homepage": "https://github.com/alsessions/one_dream#readme",
   "bugs": {
-    "url": "https://github.com/freshjuice-dev/electric-lime-11ty-starter/issues"
+    "url": "https://github.com/alsessions/one_dream/issues"
   },
   "keywords": [
     "11ty",
     "eleventy",
-    "starter",
-    "11ty-starter",
-    "template",
     "nunjucks",
     "tailwindcss",
-    "alpinejs",
-    "freshjuice"
+    "alpinejs"
   ],
   "type": "module",
   "scripts": {
